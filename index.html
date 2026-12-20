@@ -48,7 +48,7 @@ textarea{width:100%;min-height:110px;padding:12px;border:2px solid var(--ink);bo
 @media(max-width:700px){.run{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,118px) minmax(0,1fr) 54px;gap:8px;font-size:14px}}
 </style></head><body>
 <header class="hero"><div class="band"><div class="in"><h1>Ski you in January</h1>
-<p>Round 2! We're now 6 people, so the list has changed: twelve houses in and around Wintergreen, Virginia. Friday, January 15 to Monday, January 18, 2027. Rank your top three again, even if you already voted.</p></div></div>
+<p>Round 2! We're now 6 people, so the list has changed: sixteen places in and around Wintergreen, Virginia. Friday, January 15 to Monday, January 18, 2027. Rank your top three, even if you voted in round 1.</p></div></div>
 <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Snowy mountains with a chairlift, a skier with a friend's face, and Barney the dog as the moon">
 <circle cx="815" cy="68" r="66" fill="#fff3cf"/><image href="barney.webp" x="737" y="14" width="156" height="109.5"/>
 <path d="M0 270Q120 150 230 190T450 120Q560 60 660 150T900 130Q1040 90 1200 220V400H0Z" fill="var(--far)"/>
@@ -67,7 +67,7 @@ textarea{width:100%;min-height:110px;padding:12px;border:2px solid var(--ink);bo
 <div class="picks" id="picks"></div></div></section>
 
 <section class="band blue"><div class="in"><h2>What it costs each of us</h2>
-<p>House cost split 6 ways, including about 12% estimated tax, because Airbnb's listed prices leave tax out. Add skiing to see a fuller weekend.</p>
+<p>House cost split 6 ways, including about 12% estimated tax, because Airbnb and Vrbo list prices before tax. Add skiing to see a fuller weekend.</p>
 <div class="ctl"><label for="days">Days skiing <select id="days"><option>0</option><option>1</option><option>2</option><option>3</option></select></label>
 <label for="gear"><input type="checkbox" id="gear"> I need to rent skis or a board</label></div>
 <div id="bars"></div>
@@ -87,7 +87,8 @@ textarea{width:100%;min-height:110px;padding:12px;border:2px solid var(--ink);bo
 <div><h3>Buy lift tickets early</h3><p>It's MLK weekend, and January 15 to 18 is on the resort's holiday list. Tickets and rentals must be bought online in advance, and lift tickets are non-refundable. <a href="https://www.wintergreenresort.com/lift-tickets/">Ticket info</a></p></div>
 <div><h3>Tubing sells out</h3><p>It's $39 on Friday and $44 on Saturday, Sunday and the holiday for 75 minutes, sold online only. More tickets may be released the Monday before. <a href="https://www.wintergreenresort.com/activity/tubing/">Tubing info</a></p></div>
 <div><h3>Bring the right car</h3><p>The property owners' association says four-wheel drive or chains are best in snow, and warns that all-wheel drive doesn't help you stop. We should work out who has what. <a href="https://www.wtgpoa.org/roads-and-snow">Road advice</a></p></div>
-<div><h3>Don't count on the shuttle</h3><p>The resort runs a free weekend and holiday shuttle, but it's described as serving condo parking areas. Serenity Townhome lists a weekend bus to the ski area, and the Boot Dryer Townhome says it's near a pickup stop. Confirm with the host before relying on either. <a href="https://www.wintergreenresort.com/shuttle/">Shuttle info</a></p></div>
+<div><h3>Don't count on the shuttle</h3><p>The resort runs a free weekend and holiday shuttle, but it's described as serving condo parking areas. Cliffs Condo says one runs every 15 minutes Friday to Sunday, Serenity Townhome lists a weekend bus, and the Boot Dryer Townhome says it's near a pickup stop. Confirm with the host first. <a href="https://www.wintergreenresort.com/shuttle/">Shuttle info</a></p></div>
+<div><h3>Same house, higher price</h3><p>Creekside, Serenity Townhome, The Retreat, Fawn Ridge Chalet and Whispering Creek also appear to be on Vrbo, for $79 to $391 more before tax. Our links go to the cheaper Airbnb listings.</p></div>
 <div><h3>Snow isn't guaranteed</h3><p>Open terrain depends on the weather, and some hosts state outright that weather doesn't earn a refund. Check the cancellation line on each house.</p></div>
 <div><h3>Bears like leftovers</h3><p>Several hosts require us to drive our trash to bear-proof dumpsters. One guest had a bear break into their car after a pizza run.</p></div></div></div></section>
 
@@ -96,12 +97,24 @@ textarea{width:100%;min-height:110px;padding:12px;border:2px solid var(--ink);bo
 <label for="votes"><b>Counting votes?</b> Paste everyone's copied votes here. Only round 2 votes count. First place gets 3 points, second gets 2, third gets 1.</label>
 <textarea id="votes" style="margin-top:10px"></textarea><ol id="tally" aria-live="polite"></ol></div></section>
 
-<section class="band"><div class="in"><p class="note">Prices, availability, house rules and reviews were read on Airbnb on December 19, 2026, and can change. Drive times come from hosts and guests. Tax is an estimate: Nelson County's 7% lodging tax plus about 5.3% Virginia sales tax. Check the final total at checkout. Where a catch comes from a guest review, the date is given, and it may have been fixed since.</p></div></section>
+<section class="band"><div class="in"><p class="note">Prices, availability, house rules and reviews were read on Airbnb and Vrbo on December 19, 2026, and can change. Drive times come from hosts, guests and Vrbo. Airbnb scores are out of 5 and Vrbo scores are out of 10. Tax is an estimate: Nelson County's 7% lodging tax plus about 5.3% Virginia sales tax. Check the final total at checkout. Where a catch comes from a guest review, the date is given, and it may have been fixed since.</p></div></section>
 </main>
 <div id="ballot"><span id="mine" aria-live="polite"></span><button class="go" id="copy">Copy my vote</button></div>
 
 <script>{
 const H=[
+{id:'644922',v:1,n:'Cliffs Condo',r:'b',p:874,s:'10 out of 10 from 101 reviews',d:'At the top of the resort, says the host',b:'2 bedrooms, 2 baths: 1 king or queen (the listing says both), then 1 queen and twin bunks in the second room',
+ good:['Cheapest place on the mountain','101 reviews with a perfect overall score, and guests rave about the view','Host says a ski shuttle runs every 15 minutes, Friday to Sunday','Fireplace, and up to two dogs under 50 pounds are allowed'],
+ bad:['Only 2 bedrooms, so four of us would share one room and two get bunks','The listing does not confirm a smoke or carbon monoxide alarm, so ask','The host has to approve our request','No hot tub'],c:'Free before January 1, then half back before January 8'},
+{id:'2096887',v:1,n:'Eagles Court',r:'b',p:1235,s:'9.8 out of 10 from 151 reviews',d:'Right on the Eagle\'s Swoop slope',b:'2 bedrooms, 1.5 baths: 2 queens, plus a pullout in the living room',
+ good:['The only ski-in, ski-out place on this list','Walk to ski rentals, lift tickets, the market and restaurants','Ski locker, wood-burning fireplace and firewood','Up to two dogs are allowed'],
+ bad:['One shower for six people','Two of us would sleep on the living room pullout','A September 2025 guest said it needs a few minor repairs','No hot tub'],c:'Free before January 10, then non-refundable'},
+{id:'2515412',v:1,n:'The Big View',r:'b',p:1773,s:'10 out of 10 from 19 reviews',d:'On the mountain',b:'3 bedrooms, 3 baths: 1 king, 1 queen, 2 twins',
+ good:['A real bed for all 6 of us, and three full bathrooms','Remodeled, with a wood-burning fireplace and a wraparound terrace','A January 2026 guest said snow was cleared quickly during a storm'],
+ bad:['Most expensive place on the list','Only 19 reviews','No hot tub'],c:'Free before January 1, then a partial refund before January 8'},
+{id:'264975',v:1,n:'Meadow Lane Farmhouse',r:'b',p:708,s:'10 out of 10 from 107 reviews',d:'In the valley: 15 minutes to the mountaintop, says the host (Vrbo says 23)',b:'3 bedrooms, 2 baths: 1 queen, 1 double, 2 twins in a loft',
+ good:['Cheapest place on the list','A real bed for all 6 of us','Wood stove with firewood included, which a January 2026 skier loved'],
+ bad:['Never fully refundable','No carbon monoxide alarm, even though it has a wood stove, so bring one','Every ski day starts with a drive','The host has to approve our request','No hot tub'],c:'Partial refund before January 1, then non-refundable'},
 {id:'1472047063814047060',n:'Boot Dryer Townhome',r:'b',p:1710,s:'4.97 from 31 reviews',d:'On the mountain, near a shuttle stop',b:'4 bedrooms, 3.5 baths: 2 kings, 2 queens, plus a sofa bed',
  good:['Four proper bedrooms, two with their own bathroom','Ski boot and glove dryers, ski storage and a 2-car garage','Wood-burning fireplace, and a deck with a gas fire pit and grill','Can be cancelled free almost until the trip'],
  bad:['The listing marks heating, hot water and a carbon monoxide alarm as not offered. Skiers stayed in December 2025, so it may be a mistake, but ask before booking','No hot tub'],c:'Free before January 14, then a partial refund until check-in'},
@@ -109,17 +122,17 @@ const H=[
  good:['Private hot tub, big fire pit and a foosball table','Best track record on the list: 169 reviews and only two below 5 stars','A real bed for all 6 of us','Can be cancelled free almost until the trip'],
  bad:['In Afton, so every ski day means a drive','A January guest recommends AWD or 4WD if it might snow','Bring extra towels for the hot tub'],c:'Free before January 14, then a partial refund until check-in'},
 {id:'1524737848921715987',n:'The Poker Loft',r:'b',p:1050,s:'4.98 from 46 reviews',d:'1 mile from the main resort',b:'3 bedrooms, 2 baths: 1 king, 1 queen, and a sofa bed in the loft',
- good:['Cheapest house on the mountain','Wood-burning fireplace with firewood included','Poker table, PS4 and board games'],
+ good:['Cheapest three-bedroom on the mountain','Wood-burning fireplace with firewood included','Poker table, PS4 and board games'],
  bad:['Two of us would be on the sofa bed','6 people is the maximum, with no extra visitors','Quiet hours from 10 PM to 8 AM','No hot tub'],c:'Free for 24 hours after booking, then a partial refund before January 8'},
 {id:'1331401596217492627',n:'Serenity Townhome',r:'b',p:1279,s:'4.67 from 6 reviews',d:'4 minutes to the slopes, says a guest',b:'4 bedrooms, 3.5 baths: 2 kings, 1 queen, 2 twins',
  good:['Four bedrooms near the lifts for well under $300 each','Lists a weekend bus to the ski area','Wood-burning fireplace with wood included, plus a jacuzzi tub'],
- bad:['Only 6 reviews so far','Wi-Fi was out all weekend for a February 2025 guest','Stairs to get in and to every bedroom','No hot tub'],c:'Free for 24 hours after booking, then non-refundable'},
+ bad:['Only 6 reviews so far','Also on Vrbo for $199 more before tax, with a full refund until January 1','Wi-Fi was out all weekend for a February 2025 guest','Stairs to get in and to every bedroom','No hot tub'],c:'Free for 24 hours after booking, then non-refundable'},
 {id:'40431946',n:'The Log Cabin',r:'b',p:1153,s:'4.94 from 85 reviews',d:'About 5 minutes to the slopes, says a guest',b:'4 bedrooms, 2 baths: 1 queen, 1 small double, 1 twin, 1 bunk bed',
  good:['A real log cabin with a wood-burning fireplace and fire pit','Lots of happy January ski reviews, including a group of 6 adults','Long stay: in at 2 PM, out at 1 PM'],
  bad:['Small beds: one queen, and someone gets a bunk','Airbnb lists no carbon monoxide alarm even though it has a wood-burning fireplace, so bring one','No hot tub'],c:'Free for 24 hours after booking, then a partial refund before January 8'},
 {id:'740522698582691927',n:'Whispering Creek',r:'b',p:1758,s:'4.93 from 92 reviews',d:'4 minutes to the slopes',b:'3 bedrooms, 2.5 baths: 2 kings, 1 queen, plus a twin and bunks',
  good:['The only on-mountain hot tub on this list','Back on the list, because its limit is 6 adults','A December 2022 guest walked to the resort when the roads were snowy'],
- bad:['Most expensive house left','A February 2024 guest was told two cars maximum','Check-in closes at 10 PM, which is risky after work on a Friday','Anyone under 25, or living in DC, Maryland or Virginia, must message the host before booking','No refunds for weather, and we may have to shovel'],c:'Free for 24 hours after booking, then non-refundable'},
+ bad:['One of the two most expensive places left','A February 2024 guest was told two cars maximum','Check-in closes at 10 PM, which is risky after work on a Friday','Anyone under 25, or living in DC, Maryland or Virginia, must message the host before booking','No refunds for weather, and we may have to shovel'],c:'Free for 24 hours after booking, then non-refundable'},
 {id:'53215911',n:'The Retreat',r:'g',p:1568,s:'5.0 from 30 reviews',d:'A short drive to the resort lodge',b:'4 bedrooms, 3.5 baths: 1 king, 2 queens, 2 twins',
  good:['Two living areas, each with a gas fireplace, plus a fire pit and grill','No review below 5 stars','Host gave guests extra time at checkout when it snowed (November 2025)'],
  bad:['No hot tub','Whoever books must be 25 or older'],c:'Free for 24 hours after booking, then non-refundable'},
@@ -136,9 +149,9 @@ const H=[
  good:['A 1932 schoolhouse on a 50-acre farm, with goats','Half-mile walk to Devils Backbone Brewing','No review below 5 stars, plus a fire pit and an EV charger'],
  bad:['Check-in closes at 8 PM, which is tough on a Friday','Chilly on very cold nights, says a December 2025 guest','Three beds for six people, so everyone shares','We would have to sign a liability waiver','No hot tub'],c:'Free before January 1, then a partial refund before January 8'},
 {id:'49983254',n:'The Porch House',r:'b',p:787,s:'4.99 from 78 reviews',d:'In the valley: 16 miles to Wintergreen',b:'3 bedrooms, 2 baths: 1 queen, 1 double, 2 twins, plus a futon',
- good:['Cheapest house on the list','Screened porch with a heater, fire pit and gas fireplace','Check-in is open until midnight'],
+ good:['Second cheapest place on the list','Screened porch with a heater, fire pit and gas fireplace','Check-in is open until midnight'],
  bad:['No TV and no washer','Farthest from the lifts','The owners keep the basement and may walk through the yard','No hot tub'],c:'Free before January 10, then a partial refund until check-in'}];
-const P=[['Best all-rounder','Boot Dryer Townhome','Four real bedrooms near the lifts, with ski gear perks, once the host confirms the heating.'],['Hot tub or bust','Creekside','A hot tub and a bed for everyone, if we can live with the drive.'],['Cheapest by the lifts','The Poker Loft','A mile from the resort, but two of us get the sofa bed.'],['Bunny slope budget','The Porch House','The cheapest of all. No TV, so bring your personalities.']];
+const P=[['Best all-rounder','Boot Dryer Townhome','Four real bedrooms near the lifts, with ski gear perks, once the host confirms the heating.'],['Hot tub or bust','Creekside','A hot tub and a bed for everyone, if we can live with the drive.'],['Ski to the door','Eagles Court','Right on the slope, if six of us can share one shower.'],['Cheapest on the mountain','Cliffs Condo','Great views and perfect reviews, but only two bedrooms.']];
 const $=i=>document.getElementById(i),TAX=1.123,pp=h=>Math.round(h.p*TAX/6),usd=n=>'$'+n.toLocaleString('en-US');
 const M={g:'<circle cx="15" cy="15" r="13" fill="#16924a"/>',b:'<rect x="3" y="3" width="24" height="24" fill="#1f78ea"/>',k:'<path d="M15 1l12 14-12 14L3 15z" fill="#111" stroke="#fff" stroke-width="1.5"/>'},L={g:'Green circle',b:'Blue square',k:'Black diamond'};
 let S={r:[null,null,null],days:'0',gear:false,votes:''};
@@ -149,7 +162,7 @@ const by=i=>H.find(h=>h.id===i);
 $('chairs').innerHTML=[[90,214],[230,164],[370,114],[660,107],[820,148],[1080,216]].map(([x,y])=>`<g transform="translate(${x} ${y})"><path d="M0 0V34M-20 34V56H20" stroke="#10204f" stroke-width="4" fill="none"/><rect x="-20" y="36" width="36" height="12" rx="4" fill="#d92626"/></g>`).join('');
 $('picks').innerHTML=P.map(([a,n,t])=>`<div><span>${a}</span><b>${n}</b><p>${t}</p></div>`).join('');
 $('runs').innerHTML=H.map(h=>`<article class="run" id="h${h.id}"><div><div class="name"><svg viewBox="0 0 30 30" role="img" aria-label="${L[h.r]}">${M[h.r]}</svg><h3>${h.n}</h3></div>
-<div class="cost">${usd(pp(h))} <small>each, with estimated tax</small></div><div class="meta">${usd(h.p)} total before tax<br>${h.s}<br>${h.d}</div><a href="https://www.airbnb.com/rooms/${h.id}?adults=6&amp;check_in=2027-01-15&amp;check_out=2027-01-18">See photos on Airbnb</a>
+<div class="cost">${usd(pp(h))} <small>each, with estimated tax</small></div><div class="meta">${usd(h.p)} total before tax<br>${h.s}<br>${h.d}</div><a href="${h.v?`https://www.vrbo.com/${h.id}?adults=6&amp;chkin=2027-01-15&amp;chkout=2027-01-18&amp;startDate=2027-01-15&amp;endDate=2027-01-18`:`https://www.airbnb.com/rooms/${h.id}?adults=6&amp;check_in=2027-01-15&amp;check_out=2027-01-18`}">See photos on ${h.v?'Vrbo':'Airbnb'}</a>
 <div class="rank" role="group" aria-label="Rank ${h.n}">${['1st','2nd','3rd'].map((t,i)=>`<button data-h="${h.id}" data-i="${i}">${t}</button>`).join('')}</div></div>
 <div><p><b>Beds:</b> ${h.b}</p><details${innerWidth>700?' open':''}><summary>Pros, catches and cancelling</summary><h4>Why we'd love it</h4><ul>${h.good.map(x=>`<li>${x}</li>`).join('')}</ul><h4>Watch for</h4><ul>${h.bad.map(x=>`<li>${x}</li>`).join('')}</ul><p><b>Cancelling:</b> ${h.c}.</p></details></div></article>`).join('');
 const bars=()=>{const ski=+S.days*(129+(S.gear?54:0)),a=[...H].sort((x,y)=>x.p-y.p),m=pp(a[a.length-1])+ski;
